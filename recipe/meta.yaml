@@ -3,7 +3,7 @@
 
 package:
   name: r-pkgcond
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3ce8877aaa9e36b0feb12612ce29fe6c103a72dd5551ff25ad81473b305d440d
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
